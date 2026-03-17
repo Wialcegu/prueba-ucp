@@ -1,0 +1,11 @@
+{
+  "services": [
+    {
+      "id": "pago-prueba",
+      "type": "payment",
+      "protocol": "UCP",
+      "endpoint": "https://prueba-ucp.netlify.app/.netlify/functions/pago",
+      "methods": ["POST"]
+    }
+  ]
+}
